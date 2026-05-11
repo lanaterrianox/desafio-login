@@ -1,0 +1,27 @@
+{
+  "name": "desafio-login",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lanaterrianox/desafio-login.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/lanaterrianox/desafio-login/issues"
+  },
+  "homepage": "https://github.com/lanaterrianox/desafio-login#readme",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  }
+}
